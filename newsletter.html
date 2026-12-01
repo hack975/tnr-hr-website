@@ -298,11 +298,17 @@
     }).join('');
   }
 
-  function loadArticles(){
-    // Prior publications intentionally hidden pending replacement content approval.
-    renderArticles([]);
+  async function loadArticles(){
+    const now = new Date().toISOString();
+    const {data,error} = await client.from('news_articles').select('*')
+      .eq('archived',false)
+      .or('and(status.eq.published,publish_at.is.null),and(status.in.(published,scheduled),publish_at.lte.'+now+')')
+      .order('publish_at',{ascending:false,nullsFirst:false});
+    if(error){ console.error('Info Hub:',error.message); list.textContent='Unable to load articles. Please refresh or try again later.'; return; }
+    renderArticles(data || []);
   }
   loadArticles();
+  setInterval(loadArticles, 60000);
   client.channel('public-news-live').on('postgres_changes',{event:'*',schema:'public',table:'news_articles'},loadArticles).subscribe();
 })();
 </script>
