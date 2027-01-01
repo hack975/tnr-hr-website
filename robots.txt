@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://tnrconsulting.co.za/sitemap.xml
