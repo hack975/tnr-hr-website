@@ -48,6 +48,21 @@
     if (option && !service.value) option.selected = true;
   }
 
+  const question = document.getElementById('hr-question-title');
+  if (question) {
+    for (const id of ['hr-prev', 'hr-next']) {
+      document.getElementById(id).addEventListener('click', () => {
+        requestAnimationFrame(() => {
+          const steps = document.getElementById('hr-assessment-steps');
+          if (!steps.hidden) {
+            question.focus({preventScroll:true});
+            steps.scrollIntoView({block:'nearest'});
+          }
+        });
+      });
+    }
+  }
+
   const logos = document.getElementById('client-logos');
   if (!logos) return;
   const [prev, next] = document.querySelectorAll('.client-controls button');
