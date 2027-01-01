@@ -13,8 +13,9 @@
   <title>Our Services | TNR HR Business Solutions</title>
   <meta name="description" content="Comprehensive HR services including consulting, payroll, workplace hearing chairing, recruitment, and training. Tailored solutions for South African businesses.">
   <meta name="keywords" content="HR services, payroll management, recruitment, training, workplace hearings, South Africa">
-  <link rel="canonical" href="https://tnrconsulting.co.za/services.html">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="canonical" href="https://tnrconsulting.co.za/services">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/public.css">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -35,61 +36,34 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.1.0/fonts/remixicon.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
-<body>
-
-<!-- ═══ HEADER ═══ -->
-<header id="main-header" style="position:fixed;top:0;left:0;right:0;z-index:50;background:oklch(var(--background-50) / 0.95);backdrop-filter:blur(12px);border-bottom:1px solid rgba(0,0,0,0.10);">
-  <div class="editorial-container">
-    <nav class="flex items-center justify-between h-[56px] md:h-[64px]">
-      <a href="index.html" class="flex-shrink-0 flex items-center" style="margin-right: 2.5rem;">
-        <img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/14e8aa28-81b4-4c25-9661-837e119dd1ba_compressed_TNR_Logo_FullColour_Transparent.webp" alt="TNR HR Business Solutions" class="header-logo h-28 w-auto" fetchpriority="high" width="120" height="40" style="transform-origin: left center;">
-      </a>
-      <div class="hidden lg:flex items-center gap-8">
-        <a href="index.html" class="nav-link text-[0.7rem] font-sans tracking-[0.2em] uppercase text-foreground-800 whitespace-nowrap">Home</a>
-        <div class="relative" style="position:relative;">
-          <a href="services.html" class="nav-link text-[0.7rem] font-sans tracking-[0.15em] uppercase text-foreground-800 hover:text-accent-500 transition-colors whitespace-nowrap flex items-center gap-1" data-dropdown="services-dropdown">Services <i class="ri-arrow-down-s-line text-xs"></i></a>
-          <div id="services-dropdown" class="dropdown-panel">
-            <div class="py-2">
-              <a href="hr-consulting.html" class="block px-4 py-2.5 text-sm text-foreground-700 hover:bg-background-100 hover:text-accent-500 transition-colors">HR Consulting</a>
-              <a href="payroll-services.html" class="block px-4 py-2.5 text-sm text-foreground-700 hover:bg-background-100 hover:text-accent-500 transition-colors">Payroll Services</a>
-              <a href="chairing.html" class="block px-4 py-2.5 text-sm text-foreground-700 hover:bg-background-100 hover:text-accent-500 transition-colors">Chairing of Hearings</a>
-              <a href="recruitment.html" class="block px-4 py-2.5 text-sm text-foreground-700 hover:bg-background-100 hover:text-accent-500 transition-colors">Recruitment</a>
-              <a href="training.html" class="block px-4 py-2.5 text-sm text-foreground-700 hover:bg-background-100 hover:text-accent-500 transition-colors">Training</a>
-            </div>
-          </div>
+<body class="tnr-site">
+<a class="skip-link" href="#main">Skip to content</a>
+<header id="main-header">
+  <div class="tnr-wrap topbar">
+    <a class="tnr-brand" href="/" aria-label="TNR HR Business Solutions home"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/14e8aa28-81b4-4c25-9661-837e119dd1ba_compressed_TNR_Logo_FullColour_Transparent.webp" width="136" height="136" fetchpriority="high" alt="TNR HR Business Solutions"></a>
+    <button type="button" id="menu-control" aria-controls="primary-nav" aria-expanded="false"><span aria-hidden="true"></span>Menu</button>
+    <nav id="primary-nav" aria-label="Main">
+      <a href="/">Home</a>
+      <div class="nav-services">
+        <a href="/services">Services</a>
+        <button type="button" id="services-control" aria-label="Service list" aria-controls="services-list" aria-expanded="false"></button>
+        <div id="services-list">
+          <a href="/hr-consulting">HR Consulting</a>
+          <a href="/payroll-services">Payroll Services</a>
+          <a href="/chairing">Workplace Hearings</a>
+          <a href="/recruitment">Recruitment</a>
+          <a href="/training">Training</a>
         </div>
-        <a href="about.html" class="nav-link text-[0.7rem] font-sans tracking-[0.2em] uppercase text-foreground-800 whitespace-nowrap">About Us</a>
-        <a href="newsletter.html" class="nav-link text-[0.7rem] font-sans tracking-[0.2em] uppercase text-foreground-800 whitespace-nowrap">Info Hub</a>
-        <a href="careers.html" class="nav-link text-[0.7rem] font-sans tracking-[0.2em] uppercase text-foreground-800 whitespace-nowrap">Careers</a>
-        <a href="contact.html" class="nav-link text-[0.7rem] font-sans tracking-[0.2em] uppercase text-foreground-800 whitespace-nowrap">Contact</a>
-        <a href="register.html" class="nav-link text-[0.7rem] font-sans tracking-[0.2em] uppercase text-foreground-800 whitespace-nowrap">Register</a>
       </div>
-      <div class="hidden lg:flex items-center gap-3">
-        <a href="login.html" class="magnetic-btn text-[0.65rem] font-sans tracking-[0.15em] uppercase px-5 py-2.5 border border-foreground-800 text-foreground-800 hover:bg-foreground-800 hover:text-background-50 transition-colors duration-500 whitespace-nowrap"><i class="ri-user-line mr-1.5"></i>Login</a>
-      </div>
-      <button id="mobile-menu-toggle" class="lg:hidden text-foreground-800 p-2"><i class="ri-menu-line text-xl"></i></button>
+      <a href="/about">About us</a>
+      <a href="/newsletter">Info Hub</a>
+      <a href="/careers">Careers</a>
+      <a href="/register">Register</a>
+      <a class="tnr-button" href="/contact">Contact us <span aria-hidden="true">↗</span></a>
     </nav>
   </div>
-  <div id="mobile-menu" class="mobile-menu lg:hidden bg-background-50 border-t border-background-200/70">
-    <div class="editorial-container py-6 space-y-4">
-      <a href="index.html" class="block text-[0.75rem] font-sans tracking-[0.15em] uppercase py-2 text-foreground-700">Home</a>
-      <a href="about.html" class="block text-[0.75rem] font-sans tracking-[0.15em] uppercase py-2 text-foreground-700">About Us</a>
-      <span class="text-[0.7rem] font-sans tracking-[0.2em] uppercase text-foreground-500 mb-1 block pt-1">Services</span>
-      <div class="flex flex-col gap-2 pl-3 border-l-2 border-accent-200">
-      <a href="hr-consulting.html" class="block text-sm text-foreground-500 pl-4">HR Consulting</a>
-      <a href="payroll-services.html" class="block text-sm text-foreground-500 pl-4">Payroll Services</a>
-      <a href="chairing.html" class="block text-sm text-foreground-500 pl-4">Chairing of Hearings</a>
-      <a href="recruitment.html" class="block text-sm text-foreground-500 pl-4">Recruitment</a>
-      <a href="training.html" class="block text-sm text-foreground-500 pl-4">Training</a>
-      </div>
-      <a href="newsletter.html" class="block text-[0.75rem] font-sans tracking-[0.15em] uppercase py-2 text-foreground-700">Info Hub</a>
-      <a href="careers.html" class="block text-[0.75rem] font-sans tracking-[0.15em] uppercase py-2 text-foreground-700">Careers</a>
-      <a href="contact.html" class="block text-[0.75rem] font-sans tracking-[0.15em] uppercase py-2 text-foreground-700">Contact</a>
-      <a href="register.html" class="block text-[0.75rem] font-sans tracking-[0.15em] uppercase py-2 text-foreground-700">Register</a>
-      <a href="login.html" class="block text-center text-[0.7rem] font-sans tracking-[0.15em] uppercase px-5 py-3 border border-foreground-800 text-foreground-800 hover:bg-foreground-800 hover:text-background-50 transition-colors mt-2"><i class="ri-user-line mr-1.5"></i>Login</a>
-    </div>
-  </div>
 </header>
+<main id="main" tabindex="-1">
 
 <!-- ═══ PAGE HERO ═══ -->
 <section class="page-hero">
@@ -108,13 +82,13 @@
     <div class="text-center mb-16 md:mb-20">
       <span class="reveal block text-[0.65rem] font-sans tracking-[0.25em] uppercase text-secondary-500 mb-5">Comprehensive Solutions</span>
       <div class="reveal-mask"><div class="reveal-inner"><h2 class="font-sans text-2xl md:text-3xl lg:text-4xl text-foreground-950 font-light mb-6">Services Tailored to Your Needs</h2></div></div>
-      <p class="reveal reveal-delay-2 text-sm text-foreground-600 max-w-2xl mx-auto leading-relaxed">From compliance and policy to payroll and talent acquisition, we provide end-to-end HR services that help you focus on what you do best , running your business.</p>
+      <p class="reveal reveal-delay-2 text-sm text-foreground-600 max-w-2xl mx-auto leading-relaxed">Choose a service below to see what we cover and how to get started.</p>
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[2px] bg-background-300/60">
       <!-- HR Consulting -->
       <div class="reveal">
-        <a href="hr-consulting.html" class="group block bg-background-50 h-full transition-colors duration-500 hover:bg-background-200/70">
+        <a href="/hr-consulting" class="group block bg-background-50 h-full transition-colors duration-500 hover:bg-background-200/70">
           <div class="p-8 md:p-10">
             <div class="flex items-start gap-4 mb-4">
               <div class="w-10 h-10 flex items-center justify-center flex-shrink-0">
@@ -135,7 +109,7 @@
       </div>
       <!-- Payroll -->
       <div class="reveal reveal-delay-1">
-        <a href="payroll-services.html" class="group block bg-background-50 h-full transition-colors duration-500 hover:bg-background-200/70">
+        <a href="/payroll-services" class="group block bg-background-50 h-full transition-colors duration-500 hover:bg-background-200/70">
           <div class="p-8 md:p-10">
             <div class="flex items-start gap-4 mb-4">
               <div class="w-10 h-10 flex items-center justify-center flex-shrink-0">
@@ -156,7 +130,7 @@
       </div>
       <!-- Chairing -->
       <div class="reveal reveal-delay-2">
-        <a href="chairing.html" class="group block bg-background-50 h-full transition-colors duration-500 hover:bg-background-200/70">
+        <a href="/chairing" class="group block bg-background-50 h-full transition-colors duration-500 hover:bg-background-200/70">
           <div class="p-8 md:p-10">
             <div class="flex items-start gap-4 mb-4">
               <div class="w-10 h-10 flex items-center justify-center flex-shrink-0">
@@ -167,7 +141,7 @@
                 <h3 class="font-sans text-xl text-foreground-950 font-medium mb-3 transition-colors duration-300 group-hover:text-accent-500">Chairing of Workplace Hearings</h3>
               </div>
             </div>
-            <p class="text-sm text-foreground-600 leading-relaxed mb-5 pl-14">Protect your business with independent, legally robust hearing outcomes.</p>
+            <p class="text-sm text-foreground-600 leading-relaxed mb-5 pl-14">Request an independent chairperson for a workplace hearing.</p>
             <div class="flex items-center justify-between pl-14">
               <span class="text-[0.65rem] font-sans tracking-[0.2em] uppercase text-foreground-500 group-hover:text-accent-500 transition-colors duration-300">Learn More</span>
               <i class="ri-arrow-right-line text-lg text-foreground-400 group-hover:text-accent-500 group-hover:translate-x-1 transition-all duration-300"></i>
@@ -177,7 +151,7 @@
       </div>
       <!-- Recruitment -->
       <div class="reveal reveal-delay-3">
-        <a href="recruitment.html" class="group block bg-background-50 h-full transition-colors duration-500 hover:bg-background-200/70">
+        <a href="/recruitment" class="group block bg-background-50 h-full transition-colors duration-500 hover:bg-background-200/70">
           <div class="p-8 md:p-10">
             <div class="flex items-start gap-4 mb-4">
               <div class="w-10 h-10 flex items-center justify-center flex-shrink-0">
@@ -198,7 +172,7 @@
       </div>
       <!-- Training -->
       <div class="reveal reveal-delay-4">
-        <a href="training.html" class="group block bg-background-50 h-full transition-colors duration-500 hover:bg-background-200/70">
+        <a href="/training" class="group block bg-background-50 h-full transition-colors duration-500 hover:bg-background-200/70">
           <div class="p-8 md:p-10">
             <div class="flex items-start gap-4 mb-4">
               <div class="w-10 h-10 flex items-center justify-center flex-shrink-0">
@@ -220,7 +194,7 @@
     </div>
 
     <div class="text-center mt-12">
-      <a href="services.html" class="reveal magnetic-btn inline-block text-[0.7rem] font-sans tracking-[0.2em] uppercase px-10 py-4 bg-foreground-950 text-background-50 hover:bg-transparent hover:text-foreground-950 border border-foreground-950 transition-all duration-500 whitespace-nowrap">View All Services</a>
+      <a class="tnr-button" href="/contact#hr-assessment">Take the free HR assessment <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
@@ -260,210 +234,86 @@
       <span class="reveal block text-[0.65rem] font-sans tracking-[0.25em] uppercase text-accent-400 mb-5">Let's Talk</span>
       <div class="reveal-mask"><div class="reveal-inner"><h2 class="font-sans text-2xl md:text-3xl text-background-50 font-light mb-6">Not Sure Which Service You Need?</h2></div></div>
       <p class="reveal reveal-delay-2 text-sm text-background-100/70 leading-relaxed mb-10">Our team is ready to assess your needs and recommend the right combination of services for your organisation.</p>
-      <a href="contact.html" class="reveal reveal-delay-3 magnetic-btn inline-block text-[0.7rem] font-sans tracking-[0.2em] uppercase px-12 py-4 bg-primary-500 text-background-50 hover:bg-primary-600 transition-colors duration-500 whitespace-nowrap">Schedule a Consultation</a>
+      <a href="/contact" class="reveal reveal-delay-3 magnetic-btn inline-block text-[0.7rem] font-sans tracking-[0.2em] uppercase px-12 py-4 bg-primary-500 text-background-50 hover:bg-primary-600 transition-colors duration-500 whitespace-nowrap">Schedule a Consultation</a>
     </div>
   </div>
 </section>
 
-<!-- ═══ TRUSTED BY ═══ -->
-<section class="py-20 md:py-24 bg-background-100 border-t border-background-200/70 overflow-hidden">
-  <div class="editorial-container mb-12 text-center">
-    <span class="reveal block text-[0.65rem] font-sans tracking-[0.25em] uppercase text-secondary-500 mb-3">Trusted By</span>
-    <div class="reveal-mask"><div class="reveal-inner"><h3 class="font-sans text-xl md:text-2xl text-foreground-950 font-light">Leading Organisations Nationwide</h3></div></div>
-  </div>
-  <div class="relative mb-6">
-    <div class="absolute left-0 top-0 bottom-0 w-20 md:w-32 z-10 bg-gradient-to-r from-background-100 to-transparent pointer-events-none"></div>
-    <div class="absolute right-0 top-0 bottom-0 w-20 md:w-32 z-10 bg-gradient-to-l from-background-100 to-transparent pointer-events-none"></div>
-    <div class="flex animate-marquee whitespace-nowrap">
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/37cc822f-083e-4db1-aec6-128124120165_compressed_Ngcobo-NS-Inc.webp" alt="Ngcobo NS Inc"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/5935cebc-4151-4ba0-892f-8339cd2ecce4_compressed_MIHNEL-Engineers-and-Civils.webp" alt="MIHNEL Engineers and Civils"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/9f7bf669-92bc-4a08-ac33-a4f2bdca2e0b_compressed_ILitha-Labantu-NPO.webp" alt="ILitha Labantu NPO"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/17328e52-30ed-4715-bd04-3f3e67480da8_compressed_Saved-Dreams-NPO.webp" alt="Saved Dreams NPO"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/20831bc1-4a2b-4921-b701-69f878b4b976_compressed_Inkazimulo-Consulting.webp" alt="Inkazimulo Consulting"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/bed86c2b-2259-4d9a-a306-1e65b6754dea_compressed_Brown-Sugar-Restaurant.webp" alt="Brown Sugar Restaurant"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/0d559dfa-5f7e-48a3-9fdc-c0d964651ad4_compressed_MAAKE-Mining-Services.webp" alt="MAAKE Mining Services"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/2cbb0cf5-aff7-4d6b-a345-0a0ed3417b29_compressed_IUA-Business-Solutions-Pty-Ltd.webp" alt="IUA Business Solutions"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><span class="trusted-card-text">Enstra Paper</span></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/0564a997-3dab-4556-8686-c29be3ed7044_compressed_Rusmar-Packaging-Pty-Ltd.webp" alt="Rusmar Packaging"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/1d15a197-7165-43b5-8aae-bbd593ffd2dc_compressed_Computershare.webp" alt="Computershare"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/14cfaccb-3ed0-4312-9309-68555fef8fb3_compressed_Enstra-Paper-Pty-Ltd.webp" alt="Corruseal Group"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/9214d3bf-9061-40b3-919e-ae44d6c4b378_compressed_Durban-Container-Park.webp" alt="Durban Container Park"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/ec037ca1-8f0f-4405-87ac-23c0008bdf2d_compressed_Aurum-Institute.webp" alt="Aurum Institute"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><span class="trusted-card-text">NSN</span></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/74181148-3b1b-4176-a803-d1244dfba071_compressed_IGoda-Designs.webp" alt="IGoda Designs"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/f74e38ae-6a95-486a-991b-66eebf2a0967_compressed_sappi.webp" alt="SAPPI"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/2cd60e42-d59f-43c5-93b1-adee09f46a71_compressed_IConnect-SA.webp" alt="IConnect SA"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/c6d20650-a4c4-4cac-b975-559bcd031b48_compressed_SAMID-NPC.webp" alt="SAMID NPC"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><span class="trusted-card-text">Zeta Labs</span></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/4ee30e00-a7cc-4986-b0e4-a0133aac5f99_compressed_SA-Homeloans.webp" alt="SA Homeloans"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/20489ed5-9e86-4c94-8b26-7055eb42d785_compressed_clover.webp" alt="Clover"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/da5d2d7c-05c2-4f05-a73b-cb69065f2a44_compressed_Universal-Healthcare.webp" alt="Universal Healthcare"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/801d83b5-5eb8-4173-b152-26de59b6249a_compressed_ZF-Engineering-Solutions.webp" alt="ZF Engineering Solutions"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/7f24d70a-b669-4cc6-a25c-f75a57fbad8b_compressed_Limco-Group.webp" alt="Limco Group"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/7616d644-1170-4fc8-b3e9-93a712c13f08_compressed_Walhenius-Wilhemsen.webp" alt="Walhenius Wilhemsen"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/f08191d8-c04a-41fc-a96b-0c1ef4fee728_compressed_eStudy.webp" alt="eStudy"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><span class="trusted-card-text">Leechem Laboratories</span></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/64db518d-8175-4ffe-9fc5-cac773d4f75e_compressed_bid-consulting.webp" alt="Bid Consulting"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/37cc822f-083e-4db1-aec6-128124120165_compressed_Ngcobo-NS-Inc.webp" alt="Ngcobo NS Inc"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/5935cebc-4151-4ba0-892f-8339cd2ecce4_compressed_MIHNEL-Engineers-and-Civils.webp" alt="MIHNEL Engineers and Civils"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/9f7bf669-92bc-4a08-ac33-a4f2bdca2e0b_compressed_ILitha-Labantu-NPO.webp" alt="ILitha Labantu NPO"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/17328e52-30ed-4715-bd04-3f3e67480da8_compressed_Saved-Dreams-NPO.webp" alt="Saved Dreams NPO"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/20831bc1-4a2b-4921-b701-69f878b4b976_compressed_Inkazimulo-Consulting.webp" alt="Inkazimulo Consulting"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/bed86c2b-2259-4d9a-a306-1e65b6754dea_compressed_Brown-Sugar-Restaurant.webp" alt="Brown Sugar Restaurant"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/0d559dfa-5f7e-48a3-9fdc-c0d964651ad4_compressed_MAAKE-Mining-Services.webp" alt="MAAKE Mining Services"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/2cbb0cf5-aff7-4d6b-a345-0a0ed3417b29_compressed_IUA-Business-Solutions-Pty-Ltd.webp" alt="IUA Business Solutions"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><span class="trusted-card-text">Enstra Paper</span></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/0564a997-3dab-4556-8686-c29be3ed7044_compressed_Rusmar-Packaging-Pty-Ltd.webp" alt="Rusmar Packaging"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/1d15a197-7165-43b5-8aae-bbd593ffd2dc_compressed_Computershare.webp" alt="Computershare"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/14cfaccb-3ed0-4312-9309-68555fef8fb3_compressed_Enstra-Paper-Pty-Ltd.webp" alt="Corruseal Group"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/9214d3bf-9061-40b3-919e-ae44d6c4b378_compressed_Durban-Container-Park.webp" alt="Durban Container Park"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/ec037ca1-8f0f-4405-87ac-23c0008bdf2d_compressed_Aurum-Institute.webp" alt="Aurum Institute"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><span class="trusted-card-text">NSN</span></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/74181148-3b1b-4176-a803-d1244dfba071_compressed_IGoda-Designs.webp" alt="IGoda Designs"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/f74e38ae-6a95-486a-991b-66eebf2a0967_compressed_sappi.webp" alt="SAPPI"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/2cd60e42-d59f-43c5-93b1-adee09f46a71_compressed_IConnect-SA.webp" alt="IConnect SA"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/c6d20650-a4c4-4cac-b975-559bcd031b48_compressed_SAMID-NPC.webp" alt="SAMID NPC"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><span class="trusted-card-text">Zeta Labs</span></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/4ee30e00-a7cc-4986-b0e4-a0133aac5f99_compressed_SA-Homeloans.webp" alt="SA Homeloans"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/20489ed5-9e86-4c94-8b26-7055eb42d785_compressed_clover.webp" alt="Clover"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/da5d2d7c-05c2-4f05-a73b-cb69065f2a44_compressed_Universal-Healthcare.webp" alt="Universal Healthcare"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/801d83b5-5eb8-4173-b152-26de59b6249a_compressed_ZF-Engineering-Solutions.webp" alt="ZF Engineering Solutions"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/7f24d70a-b669-4cc6-a25c-f75a57fbad8b_compressed_Limco-Group.webp" alt="Limco Group"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/7616d644-1170-4fc8-b3e9-93a712c13f08_compressed_Walhenius-Wilhemsen.webp" alt="Walhenius Wilhemsen"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/f08191d8-c04a-41fc-a96b-0c1ef4fee728_compressed_eStudy.webp" alt="eStudy"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><span class="trusted-card-text">Leechem Laboratories</span></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/64db518d-8175-4ffe-9fc5-cac773d4f75e_compressed_bid-consulting.webp" alt="Bid Consulting"></div></div>
+<section class="client-section" aria-labelledby="clients-title">
+  <div class="tnr-wrap">
+    <div class="client-head"><h2 id="clients-title">Some of our clients</h2>
+      <div class="client-controls">
+        <button type="button" aria-label="Previous clients" aria-controls="client-logos">←</button>
+        <button type="button" aria-label="Next clients" aria-controls="client-logos">→</button>
+      </div>
     </div>
-  </div>
-  <div class="relative">
-    <div class="absolute left-0 top-0 bottom-0 w-20 md:w-32 z-10 bg-gradient-to-r from-background-100 to-transparent pointer-events-none"></div>
-    <div class="absolute right-0 top-0 bottom-0 w-20 md:w-32 z-10 bg-gradient-to-l from-background-100 to-transparent pointer-events-none"></div>
-    <div class="flex animate-marquee-reverse whitespace-nowrap">
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><span class="trusted-card-text">Leechem Laboratories</span></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/64db518d-8175-4ffe-9fc5-cac773d4f75e_compressed_bid-consulting.webp" alt="Bid Consulting"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/f08191d8-c04a-41fc-a96b-0c1ef4fee728_compressed_eStudy.webp" alt="eStudy"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/7616d644-1170-4fc8-b3e9-93a712c13f08_compressed_Walhenius-Wilhemsen.webp" alt="Walhenius Wilhemsen"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/7f24d70a-b669-4cc6-a25c-f75a57fbad8b_compressed_Limco-Group.webp" alt="Limco Group"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/801d83b5-5eb8-4173-b152-26de59b6249a_compressed_ZF-Engineering-Solutions.webp" alt="ZF Engineering Solutions"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/da5d2d7c-05c2-4f05-a73b-cb69065f2a44_compressed_Universal-Healthcare.webp" alt="Universal Healthcare"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/20489ed5-9e86-4c94-8b26-7055eb42d785_compressed_clover.webp" alt="Clover"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/4ee30e00-a7cc-4986-b0e4-a0133aac5f99_compressed_SA-Homeloans.webp" alt="SA Homeloans"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><span class="trusted-card-text">Zeta Labs</span></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/c6d20650-a4c4-4cac-b975-559bcd031b48_compressed_SAMID-NPC.webp" alt="SAMID NPC"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/2cd60e42-d59f-43c5-93b1-adee09f46a71_compressed_IConnect-SA.webp" alt="IConnect SA"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/f74e38ae-6a95-486a-991b-66eebf2a0967_compressed_sappi.webp" alt="SAPPI"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/74181148-3b1b-4176-a803-d1244dfba071_compressed_IGoda-Designs.webp" alt="IGoda Designs"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><span class="trusted-card-text">NSN</span></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/ec037ca1-8f0f-4405-87ac-23c0008bdf2d_compressed_Aurum-Institute.webp" alt="Aurum Institute"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/9214d3bf-9061-40b3-919e-ae44d6c4b378_compressed_Durban-Container-Park.webp" alt="Durban Container Park"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/14cfaccb-3ed0-4312-9309-68555fef8fb3_compressed_Enstra-Paper-Pty-Ltd.webp" alt="Corruseal Group"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/1d15a197-7165-43b5-8aae-bbd593ffd2dc_compressed_Computershare.webp" alt="Computershare"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/0564a997-3dab-4556-8686-c29be3ed7044_compressed_Rusmar-Packaging-Pty-Ltd.webp" alt="Rusmar Packaging"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><span class="trusted-card-text">Enstra Paper</span></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/2cbb0cf5-aff7-4d6b-a345-0a0ed3417b29_compressed_IUA-Business-Solutions-Pty-Ltd.webp" alt="IUA Business Solutions"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/0d559dfa-5f7e-48a3-9fdc-c0d964651ad4_compressed_MAAKE-Mining-Services.webp" alt="MAAKE Mining Services"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/bed86c2b-2259-4d9a-a306-1e65b6754dea_compressed_Brown-Sugar-Restaurant.webp" alt="Brown Sugar Restaurant"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/20831bc1-4a2b-4921-b701-69f878b4b976_compressed_Inkazimulo-Consulting.webp" alt="Inkazimulo Consulting"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/17328e52-30ed-4715-bd04-3f3e67480da8_compressed_Saved-Dreams-NPO.webp" alt="Saved Dreams NPO"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/9f7bf669-92bc-4a08-ac33-a4f2bdca2e0b_compressed_ILitha-Labantu-NPO.webp" alt="ILitha Labantu NPO"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/5935cebc-4151-4ba0-892f-8339cd2ecce4_compressed_MIHNEL-Engineers-and-Civils.webp" alt="MIHNEL Engineers and Civils"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/37cc822f-083e-4db1-aec6-128124120165_compressed_Ngcobo-NS-Inc.webp" alt="Ngcobo NS Inc"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><span class="trusted-card-text">Leechem Laboratories</span></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/64db518d-8175-4ffe-9fc5-cac773d4f75e_compressed_bid-consulting.webp" alt="Bid Consulting"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/f08191d8-c04a-41fc-a96b-0c1ef4fee728_compressed_eStudy.webp" alt="eStudy"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/7616d644-1170-4fc8-b3e9-93a712c13f08_compressed_Walhenius-Wilhemsen.webp" alt="Walhenius Wilhemsen"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/7f24d70a-b669-4cc6-a25c-f75a57fbad8b_compressed_Limco-Group.webp" alt="Limco Group"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/801d83b5-5eb8-4173-b152-26de59b6249a_compressed_ZF-Engineering-Solutions.webp" alt="ZF Engineering Solutions"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/da5d2d7c-05c2-4f05-a73b-cb69065f2a44_compressed_Universal-Healthcare.webp" alt="Universal Healthcare"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/20489ed5-9e86-4c94-8b26-7055eb42d785_compressed_clover.webp" alt="Clover"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/4ee30e00-a7cc-4986-b0e4-a0133aac5f99_compressed_SA-Homeloans.webp" alt="SA Homeloans"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><span class="trusted-card-text">Zeta Labs</span></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/c6d20650-a4c4-4cac-b975-559bcd031b48_compressed_SAMID-NPC.webp" alt="SAMID NPC"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/2cd60e42-d59f-43c5-93b1-adee09f46a71_compressed_IConnect-SA.webp" alt="IConnect SA"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/f74e38ae-6a95-486a-991b-66eebf2a0967_compressed_sappi.webp" alt="SAPPI"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/74181148-3b1b-4176-a803-d1244dfba071_compressed_IGoda-Designs.webp" alt="IGoda Designs"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><span class="trusted-card-text">NSN</span></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/ec037ca1-8f0f-4405-87ac-23c0008bdf2d_compressed_Aurum-Institute.webp" alt="Aurum Institute"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/9214d3bf-9061-40b3-919e-ae44d6c4b378_compressed_Durban-Container-Park.webp" alt="Durban Container Park"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/14cfaccb-3ed0-4312-9309-68555fef8fb3_compressed_Enstra-Paper-Pty-Ltd.webp" alt="Corruseal Group"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/1d15a197-7165-43b5-8aae-bbd593ffd2dc_compressed_Computershare.webp" alt="Computershare"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/0564a997-3dab-4556-8686-c29be3ed7044_compressed_Rusmar-Packaging-Pty-Ltd.webp" alt="Rusmar Packaging"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><span class="trusted-card-text">Enstra Paper</span></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/2cbb0cf5-aff7-4d6b-a345-0a0ed3417b29_compressed_IUA-Business-Solutions-Pty-Ltd.webp" alt="IUA Business Solutions"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/0d559dfa-5f7e-48a3-9fdc-c0d964651ad4_compressed_MAAKE-Mining-Services.webp" alt="MAAKE Mining Services"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/bed86c2b-2259-4d9a-a306-1e65b6754dea_compressed_Brown-Sugar-Restaurant.webp" alt="Brown Sugar Restaurant"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/20831bc1-4a2b-4921-b701-69f878b4b976_compressed_Inkazimulo-Consulting.webp" alt="Inkazimulo Consulting"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/17328e52-30ed-4715-bd04-3f3e67480da8_compressed_Saved-Dreams-NPO.webp" alt="Saved Dreams NPO"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/9f7bf669-92bc-4a08-ac33-a4f2bdca2e0b_compressed_ILitha-Labantu-NPO.webp" alt="ILitha Labantu NPO"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/5935cebc-4151-4ba0-892f-8339cd2ecce4_compressed_MIHNEL-Engineers-and-Civils.webp" alt="MIHNEL Engineers and Civils"></div></div>
-      <div class="inline-flex items-center justify-center mx-3 md:mx-4 flex-shrink-0"><div class="trusted-card"><img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/37cc822f-083e-4db1-aec6-128124120165_compressed_Ngcobo-NS-Inc.webp" alt="Ngcobo NS Inc"></div></div>
+    <div id="client-logos" tabindex="0" role="region" aria-label="Client logos">
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/37cc822f-083e-4db1-aec6-128124120165_compressed_Ngcobo-NS-Inc.webp" alt="Ngcobo NS Inc"></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/5935cebc-4151-4ba0-892f-8339cd2ecce4_compressed_MIHNEL-Engineers-and-Civils.webp" alt="MIHNEL Engineers and Civils"></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/9f7bf669-92bc-4a08-ac33-a4f2bdca2e0b_compressed_ILitha-Labantu-NPO.webp" alt="ILitha Labantu NPO"></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/17328e52-30ed-4715-bd04-3f3e67480da8_compressed_Saved-Dreams-NPO.webp" alt="Saved Dreams NPO"></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/20831bc1-4a2b-4921-b701-69f878b4b976_compressed_Inkazimulo-Consulting.webp" alt="Inkazimulo Consulting"></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/bed86c2b-2259-4d9a-a306-1e65b6754dea_compressed_Brown-Sugar-Restaurant.webp" alt="Brown Sugar Restaurant"></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/0d559dfa-5f7e-48a3-9fdc-c0d964651ad4_compressed_MAAKE-Mining-Services.webp" alt="MAAKE Mining Services"></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/2cbb0cf5-aff7-4d6b-a345-0a0ed3417b29_compressed_IUA-Business-Solutions-Pty-Ltd.webp" alt="IUA Business Solutions"></div>
+      <div class="trusted-card"><span class="trusted-card-text">Enstra Paper</span></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/0564a997-3dab-4556-8686-c29be3ed7044_compressed_Rusmar-Packaging-Pty-Ltd.webp" alt="Rusmar Packaging"></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/1d15a197-7165-43b5-8aae-bbd593ffd2dc_compressed_Computershare.webp" alt="Computershare"></div>
+      <div class="trusted-card"><span class="trusted-card-text">Corruseal Group</span></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/9214d3bf-9061-40b3-919e-ae44d6c4b378_compressed_Durban-Container-Park.webp" alt="Durban Container Park"></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/ec037ca1-8f0f-4405-87ac-23c0008bdf2d_compressed_Aurum-Institute.webp" alt="Aurum Institute"></div>
+      <div class="trusted-card"><span class="trusted-card-text">NSN</span></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/74181148-3b1b-4176-a803-d1244dfba071_compressed_IGoda-Designs.webp" alt="IGoda Designs"></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/f74e38ae-6a95-486a-991b-66eebf2a0967_compressed_sappi.webp" alt="SAPPI"></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/2cd60e42-d59f-43c5-93b1-adee09f46a71_compressed_IConnect-SA.webp" alt="IConnect SA"></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/c6d20650-a4c4-4cac-b975-559bcd031b48_compressed_SAMID-NPC.webp" alt="SAMID NPC"></div>
+      <div class="trusted-card"><span class="trusted-card-text">Zeta Labs</span></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/4ee30e00-a7cc-4986-b0e4-a0133aac5f99_compressed_SA-Homeloans.webp" alt="SA Homeloans"></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/20489ed5-9e86-4c94-8b26-7055eb42d785_compressed_clover.webp" alt="Clover"></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/da5d2d7c-05c2-4f05-a73b-cb69065f2a44_compressed_Universal-Healthcare.webp" alt="Universal Healthcare"></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/801d83b5-5eb8-4173-b152-26de59b6249a_compressed_ZF-Engineering-Solutions.webp" alt="ZF Engineering Solutions"></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/7f24d70a-b669-4cc6-a25c-f75a57fbad8b_compressed_Limco-Group.webp" alt="Limco Group"></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/7616d644-1170-4fc8-b3e9-93a712c13f08_compressed_Walhenius-Wilhemsen.webp" alt="Walhenius Wilhemsen"></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/f08191d8-c04a-41fc-a96b-0c1ef4fee728_compressed_eStudy.webp" alt="eStudy"></div>
+      <div class="trusted-card"><span class="trusted-card-text">Leechem Laboratories</span></div>
+      <div class="trusted-card"><img loading="lazy" decoding="async" src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/64db518d-8175-4ffe-9fc5-cac773d4f75e_compressed_bid-consulting.webp" alt="Bid Consulting"></div>
     </div>
   </div>
 </section>
 
-<!-- ═══ FOOTER ═══ -->
-<footer class="bg-background-100 border-t border-background-200/70">
-  <div class="editorial-container py-16 md:py-20 text-center">
-    <p class="text-[0.65rem] font-sans tracking-[0.25em] uppercase text-secondary-500 mb-4">Your Trusted HR Business Partner</p>
-    <h2 class="font-sans text-2xl md:text-3xl lg:text-4xl text-foreground-950 mb-6 max-w-2xl mx-auto leading-tight">It is always an honour to partner with you</h2>
-    <p class="text-sm text-foreground-600 max-w-lg mx-auto mb-8 leading-relaxed">Let us be the trusted partner that supports your growth, compliance, and people strategy for a thriving workforce.</p>
-    <a href="contact.html" class="inline-block text-[0.7rem] font-sans tracking-[0.2em] uppercase px-10 py-4 bg-foreground-950 text-background-50 border border-foreground-950 hover:bg-transparent hover:text-foreground-950 transition-all duration-500">Contact Us</a>
-  </div>
-  <div class="editorial-container pb-12">
-    <div class="border-t border-background-200/70 pt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+</main>
+<footer class="site-foot">
+  <div class="tnr-wrap">
+    <div class="foot-grid">
       <div>
-        <div class="mb-4">
-          <img src="https://storage.readdy-site.link/project_files/dfa9ab34-723c-4faf-958f-62921ec1b24e/14e8aa28-81b4-4c25-9661-837e119dd1ba_compressed_TNR_Logo_FullColour_Transparent.webp" alt="TNR HR Business Solutions" class="h-16 md:h-20 w-auto" loading="lazy" width="200" height="52" style="transform: scale(1.15); transform-origin: left center;">
-        </div>
-        <p class="text-sm text-foreground-600 leading-relaxed">Expert, trusted, and professional HR business solutions across South Africa.</p>
+        <strong>TNR HR Business Solutions</strong>
+        <p>Amplifying Your Business Capacity</p>
+        <a href="https://www.linkedin.com/company/tnr-hr-business-solutions/" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a>
       </div>
-      <div>
-        <h4 class="text-[0.65rem] font-sans tracking-[0.2em] uppercase text-foreground-500 mb-5">Quick Links</h4>
-        <ul class="space-y-3">
-          <li><a href="about.html" class="text-sm text-foreground-700 hover:text-accent-500 transition-colors duration-300">About Us</a></li>
-          <li><a href="services.html" class="text-sm text-foreground-700 hover:text-accent-500 transition-colors duration-300">Services</a></li>
-          <li><a href="newsletter.html" class="text-sm text-foreground-700 hover:text-accent-500 transition-colors duration-300">Info Hub</a></li>
-          <li><a href="register.html" class="text-sm text-foreground-700 hover:text-accent-500 transition-colors duration-300">Register</a></li>
-          <li><a href="contact.html" class="text-sm text-foreground-700 hover:text-accent-500 transition-colors duration-300">Contact</a></li>
-          <li><a href="careers.html" class="text-sm text-foreground-700 hover:text-accent-500 transition-colors duration-300">Careers</a></li>
-        </ul>
+      <div><h2><a href="/services">Services</a></h2>
+          <a href="/hr-consulting">HR Consulting</a>
+          <a href="/payroll-services">Payroll Services</a>
+          <a href="/chairing">Workplace Hearings</a>
+          <a href="/recruitment">Recruitment</a>
+          <a href="/training">Training</a>
       </div>
-      <div>
-        <h4 class="text-[0.65rem] font-sans tracking-[0.2em] uppercase text-foreground-500 mb-5">Services</h4>
-        <ul class="space-y-3">
-          <li><a href="hr-consulting.html" class="text-sm text-foreground-700 hover:text-accent-500 transition-colors duration-300">HR Consulting</a></li>
-          <li><a href="payroll-services.html" class="text-sm text-foreground-700 hover:text-accent-500 transition-colors duration-300">Payroll</a></li>
-          <li><a href="chairing.html" class="text-sm text-foreground-700 hover:text-accent-500 transition-colors duration-300">Chairing of Hearings</a></li>
-          <li><a href="recruitment.html" class="text-sm text-foreground-700 hover:text-accent-500 transition-colors duration-300">Recruitment</a></li>
-          <li><a href="training.html" class="text-sm text-foreground-700 hover:text-accent-500 transition-colors duration-300">Training</a></li>
-        </ul>
+      <div><h2>Explore</h2>
+        <a href="/about">About us</a><a href="/newsletter">Info Hub</a><a href="/careers">Careers</a>
+        <a href="/register">Register for updates</a><a href="/contact#hr-assessment">Free HR assessment</a>
       </div>
-      <div>
-        <h4 class="text-[0.65rem] font-sans tracking-[0.2em] uppercase text-foreground-500 mb-5">Get in Touch</h4>
-        <div class="space-y-3 text-sm text-foreground-700">
-          <p class="flex items-start gap-3"><i class="ri-map-pin-line text-accent-500 mt-0.5"></i><span>18 The Boulevard, Westway Office Park, Westville, 3620, South Africa</span></p>
-          <p class="flex items-center gap-3"><i class="ri-mail-line text-accent-500"></i><a href="mailto:pearl@tnrconsulting.co.za" class="hover:text-accent-500 transition-colors">pearl@tnrconsulting.co.za</a></p>
-          <p class="flex items-center gap-3"><i class="ri-phone-line text-accent-500"></i><span><a href="tel:0310245830" class="hover:text-accent-500">031 024 5830</a></span></p>
-          
-        </div>
+      <div><h2><a href="/contact">Contact us</a></h2>
+        <a href="tel:+27310245830">031 024 5830</a>
+        <a href="mailto:pearl@tnrconsulting.co.za">pearl@tnrconsulting.co.za</a>
+        <p>18 The Boulevard, Westway Office Park<br>Westville, 3620, South Africa</p>
       </div>
     </div>
-  </div>
-  <div class="border-t border-background-200/70">
-    <div class="editorial-container py-6 flex flex-col sm:flex-row items-center justify-between gap-3">
-      <p class="text-xs text-foreground-500">&copy; 2026 TNR HR Business Solutions Pty Ltd. All Rights Reserved.</p>
-      <div class="flex items-center gap-5">
-        <a href="https://www.linkedin.com/company/tnr-hr-business-solutions/" target="_blank" rel="noopener noreferrer" class="text-foreground-400 hover:text-accent-500 transition-colors" aria-label="LinkedIn"><i class="ri-linkedin-fill text-lg"></i></a>
-        <a href="#" class="text-foreground-400 hover:text-accent-500 transition-colors" aria-label="Facebook"><i class="ri-facebook-fill text-lg"></i></a>
-        <a href="#" class="text-foreground-400 hover:text-accent-500 transition-colors" aria-label="Instagram"><i class="ri-instagram-line text-lg"></i></a>
-        <a href="login.html" class="text-[0.6rem] text-foreground-400 hover:text-foreground-600 transition-colors">Login</a>
-      </div>
-    </div>
+    <div class="foot-base"><small>© <span id="copyright-year">2027</span> TNR HR Business Solutions Pty Ltd. All rights reserved.</small><a href="/login">Admin login</a></div>
   </div>
 </footer>
 
 
 
-<script src="js/main.js" defer></script>
+<script src="/js/public.js" defer></script>
 </body>
 </html>
