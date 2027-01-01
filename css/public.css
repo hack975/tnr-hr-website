@@ -155,10 +155,17 @@
 
 .tnr-site #hr-result, .tnr-site #hr-assessment-steps { scroll-margin-top:calc(var(--bar) + 20px); }
 .tnr-site #hr-assessment-steps h3:focus { outline:none; }
-.tnr-site main:has(#vacancies-list:not(:has([data-type]))) .filter-btn { display:none; }
+.tnr-site main:has(#vacancies-list):not(:has(#vacancies-list [data-type])) .filter-btn { display:none; }
 .tnr-site .vacancy-updates { display:block; margin-top:16px; color:var(--red); font-weight:600; text-decoration:underline; }
 @media(max-width:380px) {
   .tnr-site .foot-grid { grid-template-columns:1fr; }
   .tnr-site main a.magnetic-btn { white-space:normal; text-align:center; }
   .tnr-site #hr-assessment-steps { padding:15px; }
 }
+
+.tnr-site.article-page { background:#f5f7fa; }
+.article-page #article { overflow-wrap:anywhere; }
+.article-page #article h1 { font-weight:600; font-size:clamp(1.6rem,4vw,3rem); line-height:1.14; }
+.article-page .back-hub { display:block; width:min(1024px,92%); margin:26px auto 0; color:var(--red); font-size:14px; font-weight:500; }
+.article-page .back-hub:hover { text-decoration:underline; }
+@media print { .article-page .back-hub, .skip-link, .site-foot { display:none; } }
